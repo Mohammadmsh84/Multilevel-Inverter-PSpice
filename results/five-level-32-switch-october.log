@@ -1,0 +1,122 @@
+Warning: can't find the initialization file spinit.
+
+Note: No compatibility mode selected!
+
+
+Circuit: * source 5new
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+n90513                              0.00125994
+n03094                                 60.0012
+n90653                              0.00125994
+n03884                                -59.9987
+p12                                          0
+n02703                                     120
+n04232                                     120
+p1                                           5
+n03664                                    -120
+n03505                                    -120
+n03158                              0.00119994
+p16                                          5
+n03474                                     -60
+p5                                           0
+n11129                                       0
+n12018                                       1
+p9                                           5
+n98384                                       0
+n99778                                       1
+n03727                                -59.9986
+n99973                                      -2
+n02734                                      60
+n90548                                    -120
+p13                                          0
+n03600                                     -60
+n03758                                -119.999
+p6                                           0
+n90408                                     120
+p10                                          0
+n99843                                       0
+n12083                                       0
+n02829                                 60.0014
+n02860                              0.00143994
+p2                                           0
+n02967                                 60.0013
+n03031                              0.00131994
+n04526                              0.00119994
+n03853                              0.00131994
+p11                                          0
+n99908                                      -1
+p7                                           5
+n12148                                      -1
+n90583                                     -90
+p14                                          0
+n90443                                 30.0014
+p3                                           0
+p8                                           5
+n12213                                      -2
+n08717                              0.00119994
+p4                                           0
+n020730                                -89.992
+n90618                                -59.9986
+p15                                          5
+n90478                              0.00137994
+n08768                                       0
+b_e17#branch                            -1e-08
+b_e16#branch                                 0
+b_e15#branch                                 0
+b_e4#branch                                  0
+b_e14#branch                                 0
+b_e10#branch                            -1e-08
+b_e3#branch                                  0
+b_e9#branch                             -1e-08
+b_e13#branch                                 0
+b_e2#branch                                  0
+b_e8#branch                                  0
+b_e12#branch                                 0
+b_e1#branch                             -1e-08
+b_e18#branch                            -1e-08
+b_e11#branch                            -1e-08
+b_e7#branch                                  0
+l_l3#branch                        0.000119994
+l_l2#branch                       -5.99972e-05
+l_l1#branch                        5.99972e-05
+v_v10#branch                      -0.000179997
+v_v23#branch                                 0
+v_v9#branch                       -0.000179997
+v_v19#branch                                 0
+v_v8#branch                       -8.99987e-05
+v_v15#branch                                 0
+v_v7#branch                           -0.00012
+v_v22#branch                                 0
+v_v14#branch                       5.99972e-05
+v_v18#branch                                 0
+v_v13#branch                      -5.99972e-05
+v_v4#branch                           -0.00012
+v_v21#branch                                 0
+v_v3#branch                           -0.00012
+v_v17#branch                                 0
+v_v2#branch                       -3.00015e-05
+v_v20#branch                                 0
+v_v1#branch                       -6.00029e-05
+v_v24#branch                                 0
+v_v16#branch                                 0
+
+ Reference value :  8.87450e-03
+ Reference value :  1.94195e-02
+ Reference value :  2.86995e-02
+ Reference value :  3.85745e-02
+ Reference value :  4.94755e-02
+ Reference value :  5.88105e-02
+ Reference value :  6.49835e-02
+ Reference value :  7.16085e-02
+ Reference value :  7.87235e-02
+No. of Data Rows : 82407
+ngspice-44.2 done
