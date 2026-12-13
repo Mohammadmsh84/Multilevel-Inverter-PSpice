@@ -1,0 +1,125 @@
+{
+  "three-level-8-switch": {
+    "finite_samples": true,
+    "strictly_increasing_time": true,
+    "completed_transient": true,
+    "generator_reference_50_hz": true,
+    "bipolar_load_voltage": true,
+    "largest_low_frequency_line_50_hz": true,
+    "pwm_gate_transitions": true,
+    "switching_nodes_vary": true,
+    "resistive_load_ohm_law": true,
+    "load_node_current_balance": true
+  },
+  "three-level-16-switch-july": {
+    "finite_samples": true,
+    "strictly_increasing_time": true,
+    "completed_transient": true,
+    "generator_reference_50_hz": true,
+    "bipolar_load_voltage": true,
+    "largest_low_frequency_line_50_hz": true,
+    "pwm_gate_transitions": true,
+    "switching_nodes_vary": true,
+    "resistive_load_ohm_law": true,
+    "load_node_current_balance": true
+  },
+  "three-level-16-switch-october": {
+    "finite_samples": true,
+    "strictly_increasing_time": true,
+    "completed_transient": true,
+    "generator_reference_50_hz": true,
+    "bipolar_load_voltage": true,
+    "largest_low_frequency_line_50_hz": true,
+    "pwm_gate_transitions": true,
+    "switching_nodes_vary": true,
+    "resistive_load_ohm_law": true,
+    "load_node_current_balance": true
+  },
+  "five-level-32-switch-july": {
+    "finite_samples": true,
+    "strictly_increasing_time": true,
+    "completed_transient": true,
+    "generator_reference_50_hz": true,
+    "bipolar_load_voltage": true,
+    "largest_low_frequency_line_50_hz": true,
+    "pwm_gate_transitions": true,
+    "switching_nodes_vary": true,
+    "resistive_load_ohm_law": true,
+    "load_node_current_balance": true
+  },
+  "five-level-32-switch-october": {
+    "finite_samples": true,
+    "strictly_increasing_time": true,
+    "completed_transient": true,
+    "generator_reference_50_hz": true,
+    "bipolar_load_voltage": true,
+    "largest_low_frequency_line_50_hz": true,
+    "pwm_gate_transitions": true,
+    "switching_nodes_vary": true,
+    "resistive_load_ohm_law": true,
+    "load_node_current_balance": true
+  },
+  "seven-level-24-switch": {
+    "finite_samples": true,
+    "strictly_increasing_time": true,
+    "completed_transient": true,
+    "generator_reference_50_hz": true,
+    "bipolar_load_voltage": true,
+    "largest_low_frequency_line_50_hz": true,
+    "pwm_gate_transitions": true,
+    "switching_nodes_vary": true,
+    "resistive_load_ohm_law": true,
+    "load_node_current_balance": true
+  },
+  "seven-level-48-switch": {
+    "finite_samples": true,
+    "strictly_increasing_time": true,
+    "completed_transient": true,
+    "generator_reference_50_hz": true,
+    "bipolar_load_voltage": true,
+    "largest_low_frequency_line_50_hz": true,
+    "pwm_gate_transitions": true,
+    "switching_nodes_vary": true,
+    "resistive_load_ohm_law": true,
+    "load_node_current_balance": true
+  },
+  "mosfet-prototype": {
+    "finite_samples": true,
+    "strictly_increasing_time": true,
+    "completed_transient": true,
+    "generator_reference_50_hz": true,
+    "bipolar_load_voltage": true,
+    "largest_low_frequency_line_50_hz": true,
+    "pwm_gate_transitions": true,
+    "switching_nodes_vary": true,
+    "resistive_load_ohm_law": true
+  },
+  "seven-level-48-switch-5ohm": {
+    "finite_samples": true,
+    "strictly_increasing_time": true,
+    "completed_transient": true,
+    "generator_reference_50_hz": true,
+    "bipolar_load_voltage": true,
+    "largest_low_frequency_line_50_hz": true,
+    "pwm_gate_transitions": true,
+    "switching_nodes_vary": true,
+    "resistive_load_ohm_law": true,
+    "load_node_current_balance": true
+  },
+  "seven-level-48-switch-15ohm": {
+    "finite_samples": true,
+    "strictly_increasing_time": true,
+    "completed_transient": true,
+    "generator_reference_50_hz": true,
+    "bipolar_load_voltage": true,
+    "largest_low_frequency_line_50_hz": true,
+    "pwm_gate_transitions": true,
+    "switching_nodes_vary": true,
+    "resistive_load_ohm_law": true,
+    "load_node_current_balance": true
+  },
+  "cross_case": {
+    "five_level_archive_revisions_agree_within_0_1_percent": true,
+    "seven_level_rms_current_decreases_as_load_resistance_rises": true
+  }
+}
