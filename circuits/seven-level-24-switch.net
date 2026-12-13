@@ -1,0 +1,213 @@
+* source 7LEVEL
+V_V20         N12278 0  
++PULSE -2 -1 0 100u 100u 1n 200u
+X_S9    P5 0 N03221 N03158 SCHEMATIC1_S9 
+X_S22    P5 0 N04137 N04042 SCHEMATIC1_S22 
+X_S1    P1 0 N02703 N04232 SCHEMATIC1_S1 
+X_S14    P1 0 N03664 N03505 SCHEMATIC1_S14 
+X_S13    P7 0 N03474 N03664 SCHEMATIC1_S13 
+V_V11         N03979 N04042 50Vdc
+E_E7         P7 0 VALUE { IF((V(N11129) - V(N12018)) > 0 , 5 , 0) }
+V_V16         N12018 0  
++PULSE 2 3 0 100u 100u 1n 200u
+D_D17         N03884 N03727 Dbreak 
+V_V1         N02703 N02734 50Vdc
+V_V12         N04106 N04137 50Vdc
+D_D9         N03158 N03221 Dbreak 
+X_S10    P11 0 N03158 N03252 SCHEMATIC1_S10 
+X_S23    P12 0 N04106 N04596 SCHEMATIC1_S23 
+X_S2    P7 0 N04232 N02734 SCHEMATIC1_S2 
+E_E1         P1 0 VALUE { IF((V(N11129) - V(N12018)) < 0 , 5 , 0) }
+X_S15    P8 0 N03600 N03758 SCHEMATIC1_S15 
+D_D18         N03758 N03884 Dbreak 
+E_E8         P8 0 VALUE { IF((V(N11129) - V(N12083)) > 0 , 5 , 0) }
+V_V2         N02829 N02860 50Vdc
+D_D10         N03252 N03158 Dbreak 
+V_V21         N12343 0  
++PULSE -3 -2 0 100u 100u 1n 200u
+X_S11    P6 0 N03347 N03252 SCHEMATIC1_S11 
+X_S24    P6 0 N04596 N04137 SCHEMATIC1_S24 
+X_S3    P2 0 N02829 N02734 SCHEMATIC1_S3 
+X_S16    P2 0 N03758 N03664 SCHEMATIC1_S16 
+V_V17         N12083 0  
++PULSE 1 2 0 100u 100u 1n 200u
+E_E2         P2 0 VALUE { IF((V(N11129) - V(N12083)) < 0 , 5 , 0) }
+V_V3         N02967 N03031 50Vdc
+D_D19         N04042 N03853 Dbreak 
+E_E9         P9 0 VALUE { IF((V(N11129) - V(N12148)) > 0 , 5 , 0) }
+D_D11         N03252 N03347 Dbreak 
+X_S12    P12 0 N03252 N03411 SCHEMATIC1_S12 
+X_S4    P8 0 N02734 N02860 SCHEMATIC1_S4 
+D_D1         N04232 N02703 Dbreak 
+X_S17    P9 0 N03727 N03884 SCHEMATIC1_S17 
+V_V4         N03094 N03158 50Vdc
+D_D20         N03884 N04042 Dbreak 
+D_D3         N02734 N02829 Dbreak 
+E_E3         P3 0 VALUE { IF((V(N11129) - V(N12148)) < 0 , 5 , 0) }
+D_D12         N03411 N03252 Dbreak 
+D_D2         N02734 N04232 Dbreak 
+E_E10         P10 0 VALUE { IF((V(N11129) - V(N12213)) > 0 , 5 , 0) }
+V_V5         N03221 N03252 50Vdc
+L_L1         N03411 N08717  2m  
+D_D4         N02860 N02734 Dbreak 
+X_S5    P3 0 N02967 N02860 SCHEMATIC1_S5 
+V_V13         N04232 0 95Vdc
+X_S18    P3 0 N03884 N03758 SCHEMATIC1_S18 
+V_V18         N12148 0  
++PULSE 0 1 0 100u 100u 1n 200u
+D_D21         N04137 N03979 Dbreak 
+V_V6         N03347 N03411 50Vdc
+E_E4         P4 0 VALUE { IF((V(N11129) - V(N12213)) < 0 , 5 , 0) }
+L_L2         N08717 N04596  2m  
+D_D13         N020730 N03474 Dbreak 
+V_V14         0 N03505 95Vdc
+X_S6    P9 0 N02860 N03031 SCHEMATIC1_S6 
+E_E11         P11 0 VALUE { IF((V(N11129) - V(N12278)) > 0 , 5 , 0) }
+X_S19    P10 0 N03853 N04042 SCHEMATIC1_S19 
+D_D22         N04042 N04137 Dbreak 
+D_D5         N02860 N02967 Dbreak 
+V_V7         N03474 N03505 50Vdc
+V_V15         N11129 0  
++SIN 0 2.9 50 0 0 0
+L_L3         N08768 0  5m  
+D_D14         N03505 N020730 Dbreak 
+E_E5         P5 0 VALUE { IF((V(N11129) - V(N12278)) < 0 , 5 , 0) }
+D_D6         N03031 N02860 Dbreak 
+X_S7    P4 0 N03094 N03031 SCHEMATIC1_S7 
+V_V8         N03600 N03664 50Vdc
+V_V19         N12213 0  
++PULSE -1 0 0 100u 100u 1n 200u
+X_S20    P4 0 N04042 N03884 SCHEMATIC1_S20 
+R_R1         N08717 N08768  10  
+E_E12         P12 0 VALUE { IF((V(N11129) - V(N12343)) > 0 , 5 , 0) }
+D_D23         N04596 N04106 Dbreak 
+D_D15         N03758 N03600 Dbreak 
+V_V9         N03727 N03758 50Vdc
+D_D24         N04137 N04596 Dbreak 
+X_S8    P10 0 N03031 N03158 SCHEMATIC1_S8 
+E_E6         P6 0 VALUE { IF((V(N11129) - V(N12343)) < 0 , 5 , 0) }
+X_S21    P11 0 N03979 N04137 SCHEMATIC1_S21 
+D_D7         N03031 N03094 Dbreak 
+D_D16         N03664 N03758 Dbreak 
+V_V10         N03853 N03884 50Vdc
+D_D8         N03158 N03031 Dbreak 
+
+.subckt SCHEMATIC1_S9 1 2 3 4  
+S_S9         3 4 1 2 Sbreak
+RS_S9         1 2 1G
+.ends SCHEMATIC1_S9
+
+.subckt SCHEMATIC1_S22 1 2 3 4  
+S_S22         3 4 1 2 Sbreak
+RS_S22         1 2 1G
+.ends SCHEMATIC1_S22
+
+.subckt SCHEMATIC1_S1 1 2 3 4  
+S_S1         3 4 1 2 Sbreak
+RS_S1         1 2 1G
+.ends SCHEMATIC1_S1
+
+.subckt SCHEMATIC1_S14 1 2 3 4  
+S_S14         3 4 1 2 Sbreak
+RS_S14         1 2 1G
+.ends SCHEMATIC1_S14
+
+.subckt SCHEMATIC1_S13 1 2 3 4  
+S_S13         3 4 1 2 Sbreak
+RS_S13         1 2 1G
+.ends SCHEMATIC1_S13
+
+.subckt SCHEMATIC1_S10 1 2 3 4  
+S_S10         3 4 1 2 Sbreak
+RS_S10         1 2 1G
+.ends SCHEMATIC1_S10
+
+.subckt SCHEMATIC1_S23 1 2 3 4  
+S_S23         3 4 1 2 Sbreak
+RS_S23         1 2 1G
+.ends SCHEMATIC1_S23
+
+.subckt SCHEMATIC1_S2 1 2 3 4  
+S_S2         3 4 1 2 Sbreak
+RS_S2         1 2 1G
+.ends SCHEMATIC1_S2
+
+.subckt SCHEMATIC1_S15 1 2 3 4  
+S_S15         3 4 1 2 Sbreak
+RS_S15         1 2 1G
+.ends SCHEMATIC1_S15
+
+.subckt SCHEMATIC1_S11 1 2 3 4  
+S_S11         3 4 1 2 Sbreak
+RS_S11         1 2 1G
+.ends SCHEMATIC1_S11
+
+.subckt SCHEMATIC1_S24 1 2 3 4  
+S_S24         3 4 1 2 Sbreak
+RS_S24         1 2 1G
+.ends SCHEMATIC1_S24
+
+.subckt SCHEMATIC1_S3 1 2 3 4  
+S_S3         3 4 1 2 Sbreak
+RS_S3         1 2 1G
+.ends SCHEMATIC1_S3
+
+.subckt SCHEMATIC1_S16 1 2 3 4  
+S_S16         3 4 1 2 Sbreak
+RS_S16         1 2 1G
+.ends SCHEMATIC1_S16
+
+.subckt SCHEMATIC1_S12 1 2 3 4  
+S_S12         3 4 1 2 Sbreak
+RS_S12         1 2 1G
+.ends SCHEMATIC1_S12
+
+.subckt SCHEMATIC1_S4 1 2 3 4  
+S_S4         3 4 1 2 Sbreak
+RS_S4         1 2 1G
+.ends SCHEMATIC1_S4
+
+.subckt SCHEMATIC1_S17 1 2 3 4  
+S_S17         3 4 1 2 Sbreak
+RS_S17         1 2 1G
+.ends SCHEMATIC1_S17
+
+.subckt SCHEMATIC1_S5 1 2 3 4  
+S_S5         3 4 1 2 Sbreak
+RS_S5         1 2 1G
+.ends SCHEMATIC1_S5
+
+.subckt SCHEMATIC1_S18 1 2 3 4  
+S_S18         3 4 1 2 Sbreak
+RS_S18         1 2 1G
+.ends SCHEMATIC1_S18
+
+.subckt SCHEMATIC1_S6 1 2 3 4  
+S_S6         3 4 1 2 Sbreak
+RS_S6         1 2 1G
+.ends SCHEMATIC1_S6
+
+.subckt SCHEMATIC1_S19 1 2 3 4  
+S_S19         3 4 1 2 Sbreak
+RS_S19         1 2 1G
+.ends SCHEMATIC1_S19
+
+.subckt SCHEMATIC1_S7 1 2 3 4  
+S_S7         3 4 1 2 Sbreak
+RS_S7         1 2 1G
+.ends SCHEMATIC1_S7
+
+.subckt SCHEMATIC1_S20 1 2 3 4  
+S_S20         3 4 1 2 Sbreak
+RS_S20         1 2 1G
+.ends SCHEMATIC1_S20
+
+.subckt SCHEMATIC1_S8 1 2 3 4  
+S_S8         3 4 1 2 Sbreak
+RS_S8         1 2 1G
+.ends SCHEMATIC1_S8
+
+.subckt SCHEMATIC1_S21 1 2 3 4  
+S_S21         3 4 1 2 Sbreak
+RS_S21         1 2 1G
+.ends SCHEMATIC1_S21

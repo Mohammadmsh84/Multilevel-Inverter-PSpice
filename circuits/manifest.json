@@ -1,0 +1,123 @@
+{
+  "three-level-8-switch": {
+    "capture_netlist": "circuits/three-level-8-switch.net",
+    "original_netlist": "july-3-and-7-level.zip/3LEVEL-SCHEMATIC1.net",
+    "load_nodes": [
+      "N05431",
+      "N05489"
+    ],
+    "gate_nodes": [
+      "P1"
+    ],
+    "reference_node": "N05958",
+    "switches": 8,
+    "diodes": 8,
+    "prototype": false
+  },
+  "three-level-16-switch-july": {
+    "capture_netlist": "circuits/three-level-16-switch-july.net",
+    "original_netlist": "july-3-and-5-level-full-bridge.zip/3LEVEL-SCHEMATIC1.net",
+    "load_nodes": [
+      "N05458",
+      "N10988"
+    ],
+    "gate_nodes": [
+      "P1"
+    ],
+    "reference_node": "N05958",
+    "switches": 16,
+    "diodes": 16,
+    "prototype": false
+  },
+  "three-level-16-switch-october": {
+    "capture_netlist": "circuits/three-level-16-switch-october.net",
+    "original_netlist": "october-3-and-5-level-full-bridge.zip/3LEVEL-SCHEMATIC1.net",
+    "load_nodes": [
+      "N05458",
+      "N10988"
+    ],
+    "gate_nodes": [
+      "P1"
+    ],
+    "reference_node": "N05958",
+    "switches": 16,
+    "diodes": 16,
+    "prototype": false
+  },
+  "five-level-32-switch-july": {
+    "capture_netlist": "circuits/five-level-32-switch-july.net",
+    "original_netlist": "july-3-and-5-level-full-bridge.zip/5NEW-SCHEMATIC1.net",
+    "load_nodes": [
+      "N08717",
+      "N08768"
+    ],
+    "gate_nodes": [
+      "P1"
+    ],
+    "reference_node": "N11129",
+    "switches": 32,
+    "diodes": 32,
+    "prototype": false
+  },
+  "five-level-32-switch-october": {
+    "capture_netlist": "circuits/five-level-32-switch-october.net",
+    "original_netlist": "october-3-and-5-level-full-bridge.zip/5NEW-SCHEMATIC1.net",
+    "load_nodes": [
+      "N08717",
+      "N08768"
+    ],
+    "gate_nodes": [
+      "P1"
+    ],
+    "reference_node": "N11129",
+    "switches": 32,
+    "diodes": 32,
+    "prototype": false
+  },
+  "seven-level-24-switch": {
+    "capture_netlist": "circuits/seven-level-24-switch.net",
+    "original_netlist": "july-3-and-7-level.zip/7LEVEL-SCHEMATIC1.net",
+    "load_nodes": [
+      "N08717",
+      "N08768"
+    ],
+    "gate_nodes": [
+      "P1"
+    ],
+    "reference_node": "N11129",
+    "switches": 24,
+    "diodes": 24,
+    "prototype": false
+  },
+  "seven-level-48-switch": {
+    "capture_netlist": "circuits/seven-level-48-switch.net",
+    "original_netlist": "october-7-level-project-index.zip/7NEW-SCHEMATIC1.net",
+    "load_nodes": [
+      "N08717",
+      "N08768"
+    ],
+    "gate_nodes": [
+      "P1"
+    ],
+    "reference_node": "N116655",
+    "switches": 48,
+    "diodes": 48,
+    "prototype": false
+  },
+  "mosfet-prototype": {
+    "capture_netlist": "circuits/mosfet-prototype.net",
+    "original_netlist": "mosfet-prototype.zip/CIRCUIT-SCHEMATIC1.net",
+    "load_nodes": [
+      "N03943",
+      "0"
+    ],
+    "gate_nodes": [
+      "N00439",
+      "N00634"
+    ],
+    "reference_node": "SREF",
+    "switches": 8,
+    "diodes": 0,
+    "prototype": true
+  }
+}

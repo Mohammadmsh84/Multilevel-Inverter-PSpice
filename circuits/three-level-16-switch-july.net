@@ -1,0 +1,143 @@
+* source 3LEVEL
+X_S1    P1 0 N00999 N01544 SCHEMATIC1_S1 
+X_S12    P8 0 N00694 N01098 SCHEMATIC1_S12 
+D_D3         N00694 N00725 Dbreak 
+E_E4         P4 0 VALUE { IF((V(N05958) - V(N06151)) < 0 , 5 , 0) }
+V_V4         N01194 N01226 1000
+V_V13         N23749 0  
++PULSE -1 0 0 100u 100u 1n 200u
+E_E5         P6 0 VALUE { IF((V(N11811) - V(N23681)) < 0 , 5 , 0) }
+D_D4         N01098 N00694 Dbreak 
+X_S2    P3 0 N01544 N00694 SCHEMATIC1_S2 
+X_S13    P7 0 N01130 N01226 SCHEMATIC1_S13 
+L_L1         N01098 N05458  2mH  
+V_V8         N06086 0  
++PULSE 0 1 0 100u 100u 1n 200u
+E_E7         P7 0 VALUE { IF((V(N11811) - V(N23749)) > 0 , 5 , 0) }
+X_S3    P2 0 N00725 N00694 SCHEMATIC1_S3 
+E_E6         P5 0 VALUE { IF((V(N11811) - V(N23681)) > 0 , 5 , 0) }
+L_L2         N05458 N02452  2mH  
+D_D5         N01226 N01130 Dbreak 
+X_S14    P5 0 N01226 N01162 SCHEMATIC1_S14 
+V_V12         N23681 0  
++PULSE 0 1 0 100u 100u 1n 200u
+D_D6         N01162 N01226 Dbreak 
+X_S4    P4 0 N00694 N01098 SCHEMATIC1_S4 
+D_D13         N00694 N00725 Dbreak 
+E_E8         P8 0 VALUE { IF((V(N11811) - V(N23749)) < 0 , 5 , 0) }
+X_S15    P8 0 N01194 N02452 SCHEMATIC1_S15 
+R_R1         N10988 N05458  10  
+V_V9         N06151 0  
++PULSE -1 0 0 100u 100u 1n 200u
+D_D14         N01098 N00694 Dbreak 
+L_L3         0 N10988  5mH  
+X_S5    P3 0 N01130 N01226 SCHEMATIC1_S5 
+D_D7         N02452 N01194 Dbreak 
+X_S16    P6 0 N02452 N01226 SCHEMATIC1_S16 
+V_V5         N01544 0 2000
+D_D15         N01226 N01130 Dbreak 
+E_E1         P1 0 VALUE { IF((V(N05958) - V(N06086)) > 0 , 5 , 0) }
+D_D8         N01226 N02452 Dbreak 
+X_S6    P1 0 N01226 N01162 SCHEMATIC1_S6 
+X_S9    P5 0 N00999 N01544 SCHEMATIC1_S9 
+V_V6         0 N01162 2000
+D_D16         N01162 N01226 Dbreak 
+V_V10         N11811 0  
++SIN 0 -0.9 50 0 0 0
+E_E2         P2 0 VALUE { IF((V(N05958) - V(N06151)) > 0 , 5 , 0) }
+X_S7    P4 0 N01194 N02452 SCHEMATIC1_S7 
+X_S10    P7 0 N01544 N00694 SCHEMATIC1_S10 
+D_D17         N02452 N01194 Dbreak 
+V_V1         N00999 N00694 1000
+V_V7         N05958 0  
++SIN 0 0.9 50 0 0 0
+D_D1         N01544 N00999 Dbreak 
+D_D18         N01226 N02452 Dbreak 
+V_V2         N00725 N01098 1000
+X_S8    P2 0 N02452 N01226 SCHEMATIC1_S8 
+D_D9         N01544 N00999 Dbreak 
+E_E3         P3 0 VALUE { IF((V(N05958) - V(N06086)) < 0 , 5 , 0) }
+D_D2         N00694 N01544 Dbreak 
+X_S11    P6 0 N00725 N00694 SCHEMATIC1_S11 
+V_V3         N01130 N01162 1000
+D_D10         N00694 N01544 Dbreak 
+
+.subckt SCHEMATIC1_S1 1 2 3 4  
+S_S1         3 4 1 2 Sbreak
+RS_S1         1 2 1G
+.ends SCHEMATIC1_S1
+
+.subckt SCHEMATIC1_S12 1 2 3 4  
+S_S12         3 4 1 2 Sbreak
+RS_S12         1 2 1G
+.ends SCHEMATIC1_S12
+
+.subckt SCHEMATIC1_S2 1 2 3 4  
+S_S2         3 4 1 2 Sbreak
+RS_S2         1 2 1G
+.ends SCHEMATIC1_S2
+
+.subckt SCHEMATIC1_S13 1 2 3 4  
+S_S13         3 4 1 2 Sbreak
+RS_S13         1 2 1G
+.ends SCHEMATIC1_S13
+
+.subckt SCHEMATIC1_S3 1 2 3 4  
+S_S3         3 4 1 2 Sbreak
+RS_S3         1 2 1G
+.ends SCHEMATIC1_S3
+
+.subckt SCHEMATIC1_S14 1 2 3 4  
+S_S14         3 4 1 2 Sbreak
+RS_S14         1 2 1G
+.ends SCHEMATIC1_S14
+
+.subckt SCHEMATIC1_S4 1 2 3 4  
+S_S4         3 4 1 2 Sbreak
+RS_S4         1 2 1G
+.ends SCHEMATIC1_S4
+
+.subckt SCHEMATIC1_S15 1 2 3 4  
+S_S15         3 4 1 2 Sbreak
+RS_S15         1 2 1G
+.ends SCHEMATIC1_S15
+
+.subckt SCHEMATIC1_S5 1 2 3 4  
+S_S5         3 4 1 2 Sbreak
+RS_S5         1 2 1G
+.ends SCHEMATIC1_S5
+
+.subckt SCHEMATIC1_S16 1 2 3 4  
+S_S16         3 4 1 2 Sbreak
+RS_S16         1 2 1G
+.ends SCHEMATIC1_S16
+
+.subckt SCHEMATIC1_S6 1 2 3 4  
+S_S6         3 4 1 2 Sbreak
+RS_S6         1 2 1G
+.ends SCHEMATIC1_S6
+
+.subckt SCHEMATIC1_S9 1 2 3 4  
+S_S9         3 4 1 2 Sbreak
+RS_S9         1 2 1G
+.ends SCHEMATIC1_S9
+
+.subckt SCHEMATIC1_S7 1 2 3 4  
+S_S7         3 4 1 2 Sbreak
+RS_S7         1 2 1G
+.ends SCHEMATIC1_S7
+
+.subckt SCHEMATIC1_S10 1 2 3 4  
+S_S10         3 4 1 2 Sbreak
+RS_S10         1 2 1G
+.ends SCHEMATIC1_S10
+
+.subckt SCHEMATIC1_S8 1 2 3 4  
+S_S8         3 4 1 2 Sbreak
+RS_S8         1 2 1G
+.ends SCHEMATIC1_S8
+
+.subckt SCHEMATIC1_S11 1 2 3 4  
+S_S11         3 4 1 2 Sbreak
+RS_S11         1 2 1G
+.ends SCHEMATIC1_S11
