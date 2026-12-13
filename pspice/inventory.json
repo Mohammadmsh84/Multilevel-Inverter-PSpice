@@ -1,0 +1,350 @@
+{
+  "project_snapshots": {
+    "mosfet-prototype": {
+      "archive": "mosfet-prototype.zip",
+      "input_group": "circuit",
+      "native_members": [
+        "circuit.png",
+        "CIRCUIT-SCHEMATIC1.ALS",
+        "CIRCUIT-SCHEMATIC1.net",
+        "CIRCUIT.DBK",
+        "CIRCUIT.DSN",
+        "circuit.opj"
+      ],
+      "probe_data": {}
+    },
+    "july-3-and-7-level": {
+      "archive": "july-3-and-7-level.zip",
+      "input_group": "Pspice/3&7LEVEL",
+      "native_members": [
+        "3LEVEL.DBK",
+        "3LEVEL.DSN",
+        "3LEVEL.opj",
+        "3LEVEL-SCHEMATIC1.ALS",
+        "3LEVEL-SCHEMATIC1.net",
+        "3level-SCHEMATIC1-one.mrk",
+        "3level-SCHEMATIC1-one.out",
+        "3level-SCHEMATIC1-one.prb",
+        "3level-SCHEMATIC1-one.sim",
+        "3level-SCHEMATIC1-one.sim.1OP",
+        "3level-SCHEMATIC1-one.sim.cir",
+        "3level-SCHEMATIC1-one.sim.mif",
+        "7LEVEL.DBK",
+        "7LEVEL.docx",
+        "7LEVEL.DSN",
+        "7LEVEL.opj",
+        "7LEVEL-SCHEMATIC1.ALS",
+        "7LEVEL-SCHEMATIC1.net",
+        "7level-SCHEMATIC1-one.mrk",
+        "7level-SCHEMATIC1-one.out",
+        "7level-SCHEMATIC1-one.out.1",
+        "7level-SCHEMATIC1-one.prb",
+        "7level-SCHEMATIC1-one.sim",
+        "7level-schematic1-one.sim.1OP",
+        "7level-schematic1-one.sim.cir",
+        "7level-schematic1-one.sim.mif"
+      ],
+      "probe_data": {
+        "3level-SCHEMATIC1-one.dat": "july-3-and-7-level--3level-schematic1-one.dat.gz",
+        "7level-SCHEMATIC1-one.dat": "july-3-and-7-level--7level-schematic1-one.dat.gz"
+      }
+    },
+    "july-3-and-7-level-export": {
+      "archive": "july-3-and-7-level-export.zip",
+      "input_group": "3&7LEVEL",
+      "native_members": [
+        "7LEVEL.docx",
+        "7LEVEL.DSN",
+        "7LEVEL.opj",
+        "7LEVEL-SCHEMATIC1.ALS",
+        "7LEVEL-SCHEMATIC1.net",
+        "7level-SCHEMATIC1-one.mrk",
+        "7level-SCHEMATIC1-one.out",
+        "7level-SCHEMATIC1-one.out.1",
+        "7level-SCHEMATIC1-one.prb",
+        "7level-SCHEMATIC1-one.sim",
+        "7level-schematic1-one.sim.1OP",
+        "7level-schematic1-one.sim.cir",
+        "7level-schematic1-one.sim.mif",
+        "3LEVEL.DBK",
+        "3LEVEL.DSN",
+        "3LEVEL.opj",
+        "3LEVEL-SCHEMATIC1.ALS",
+        "3LEVEL-SCHEMATIC1.net",
+        "3level-SCHEMATIC1-one.mrk",
+        "3level-SCHEMATIC1-one.out",
+        "3level-SCHEMATIC1-one.prb",
+        "3level-SCHEMATIC1-one.sim",
+        "3level-SCHEMATIC1-one.sim.1OP",
+        "3level-SCHEMATIC1-one.sim.cir",
+        "3level-SCHEMATIC1-one.sim.mif",
+        "7LEVEL.DBK"
+      ],
+      "probe_data": {}
+    },
+    "july-3-and-5-level-full-bridge": {
+      "archive": "july-3-and-5-level-full-bridge.zip",
+      "input_group": "Pspice/3&5 Level Full Bridge",
+      "native_members": [
+        "3&5 Level Full Bridge.pdf",
+        "3LEVEL.DBK",
+        "3LEVEL.DSN",
+        "3LEVEL.opj",
+        "3LEVEL-SCHEMATIC1.ALS",
+        "3LEVEL-SCHEMATIC1.net",
+        "3level-SCHEMATIC1-2.mrk",
+        "3level-SCHEMATIC1-2.out",
+        "3level-SCHEMATIC1-2.prb",
+        "3level-SCHEMATIC1-2.sim",
+        "3level-SCHEMATIC1-2.sim.1OP",
+        "3level-SCHEMATIC1-2.sim.cir",
+        "3level-SCHEMATIC1-2.sim.mif",
+        "3level-SCHEMATIC1-one.mrk",
+        "3level-SCHEMATIC1-one.out",
+        "3level-SCHEMATIC1-one.out.1",
+        "3level-SCHEMATIC1-one.prb",
+        "3level-SCHEMATIC1-one.sim",
+        "3level-SCHEMATIC1-one.sim.1OP",
+        "3level-SCHEMATIC1-one.sim.cir",
+        "3level-SCHEMATIC1-one.sim.mif",
+        "5NEW.DBK",
+        "5NEW.DSN",
+        "5new.opj",
+        "5NEW-SCHEMATIC1.ALS",
+        "5NEW-SCHEMATIC1.net",
+        "5new-SCHEMATIC1-one.mrk",
+        "5new-SCHEMATIC1-one.out",
+        "5new-SCHEMATIC1-one.out.1",
+        "5new-SCHEMATIC1-one.prb",
+        "5new-SCHEMATIC1-one.sim",
+        "5new-SCHEMATIC1-one.sim.1OP",
+        "5new-SCHEMATIC1-one.sim.cir",
+        "5new-SCHEMATIC1-one.sim.mif"
+      ],
+      "probe_data": {
+        "3level-SCHEMATIC1-2.dat": "july-3-and-5-level-full-bridge--3level-schematic1-2.dat.gz",
+        "3level-SCHEMATIC1-one.dat": "july-3-and-5-level-full-bridge--3level-schematic1-one.dat.gz",
+        "5new-SCHEMATIC1-one.dat": "july-3-and-5-level-full-bridge--5new-schematic1-one.dat.gz"
+      }
+    },
+    "july-3-and-5-level-full-bridge-export": {
+      "archive": "july-3-and-5-level-full-bridge-export.zip",
+      "input_group": "3&5 Level Full Bridge",
+      "native_members": [
+        "3&5 Level Full Bridge.pdf",
+        "3LEVEL.DBK",
+        "3LEVEL.DSN",
+        "3LEVEL.opj",
+        "3LEVEL-SCHEMATIC1.ALS",
+        "3LEVEL-SCHEMATIC1.net",
+        "3level-SCHEMATIC1-2.mrk",
+        "3level-SCHEMATIC1-2.out",
+        "3level-SCHEMATIC1-2.prb",
+        "3level-SCHEMATIC1-2.sim",
+        "3level-SCHEMATIC1-2.sim.1OP",
+        "3level-SCHEMATIC1-2.sim.cir",
+        "3level-SCHEMATIC1-2.sim.mif",
+        "3level-SCHEMATIC1-one.mrk",
+        "3level-SCHEMATIC1-one.out",
+        "3level-SCHEMATIC1-one.out.1",
+        "3level-SCHEMATIC1-one.prb",
+        "3level-SCHEMATIC1-one.sim",
+        "3level-SCHEMATIC1-one.sim.1OP",
+        "3level-SCHEMATIC1-one.sim.cir",
+        "3level-SCHEMATIC1-one.sim.mif",
+        "5NEW.DBK",
+        "5NEW.DSN",
+        "5new.opj",
+        "5NEW-SCHEMATIC1.ALS",
+        "5NEW-SCHEMATIC1.net",
+        "5new-SCHEMATIC1-one.mrk",
+        "5new-SCHEMATIC1-one.out",
+        "5new-SCHEMATIC1-one.out.1",
+        "5new-SCHEMATIC1-one.prb",
+        "5new-SCHEMATIC1-one.sim",
+        "5new-SCHEMATIC1-one.sim.1OP",
+        "5new-SCHEMATIC1-one.sim.cir",
+        "5new-SCHEMATIC1-one.sim.mif"
+      ],
+      "probe_data": {}
+    },
+    "october-3-and-5-level-full-bridge": {
+      "archive": "october-3-and-5-level-full-bridge.zip",
+      "input_group": "New folder",
+      "native_members": [
+        "3&5 Level Full Bridge.pdf",
+        "3LEVEL-SCHEMATIC1.ALS",
+        "3LEVEL-SCHEMATIC1.net",
+        "3LEVEL.DBK",
+        "3LEVEL.DSN",
+        "3LEVEL.opj",
+        "3level-SCHEMATIC1-2.mrk",
+        "3level-SCHEMATIC1-2.out",
+        "3level-SCHEMATIC1-2.prb",
+        "3level-SCHEMATIC1-2.sim",
+        "3level-SCHEMATIC1-2.sim.1OP",
+        "3level-SCHEMATIC1-2.sim.cir",
+        "3level-SCHEMATIC1-2.sim.mif",
+        "3level-SCHEMATIC1-3.mrk",
+        "3level-SCHEMATIC1-3.out",
+        "3level-SCHEMATIC1-3.prb",
+        "3level-SCHEMATIC1-3.sim",
+        "3level-SCHEMATIC1-3.sim.1OP",
+        "3level-SCHEMATIC1-3.sim.cir",
+        "3level-SCHEMATIC1-3.sim.mif",
+        "3level-SCHEMATIC1-one.mrk",
+        "3level-SCHEMATIC1-one.out",
+        "3level-SCHEMATIC1-one.out.1",
+        "3level-SCHEMATIC1-one.prb",
+        "3level-SCHEMATIC1-one.sim",
+        "3level-SCHEMATIC1-one.sim.1OP",
+        "3level-SCHEMATIC1-one.sim.cir",
+        "3level-SCHEMATIC1-one.sim.mif",
+        "5NEW-SCHEMATIC1.ALS",
+        "5NEW-SCHEMATIC1.net",
+        "5NEW.DBK",
+        "5NEW.DSN",
+        "5new-SCHEMATIC1-2.mrk",
+        "5new-SCHEMATIC1-2.out",
+        "5new-SCHEMATIC1-2.out.1",
+        "5new-SCHEMATIC1-2.prb",
+        "5new-SCHEMATIC1-2.sim",
+        "5new-SCHEMATIC1-2.sim.1OP",
+        "5new-SCHEMATIC1-2.sim.cir",
+        "5new-SCHEMATIC1-2.sim.mif",
+        "5new-SCHEMATIC1-one.mrk",
+        "5new-SCHEMATIC1-one.out",
+        "5new-SCHEMATIC1-one.out.1",
+        "5new-SCHEMATIC1-one.prb",
+        "5new-SCHEMATIC1-one.sim",
+        "5new-SCHEMATIC1-one.sim.1OP",
+        "5new-SCHEMATIC1-one.sim.cir",
+        "5new-SCHEMATIC1-one.sim.mif",
+        "5new.opj"
+      ],
+      "probe_data": {
+        "3level-SCHEMATIC1-3.dat": "october-3-and-5-level-full-bridge--3level-schematic1-3.dat.gz",
+        "3level-SCHEMATIC1-one.dat": "october-3-and-5-level-full-bridge--3level-schematic1-one.dat.gz",
+        "5new-SCHEMATIC1-2.dat": "october-3-and-5-level-full-bridge--5new-schematic1-2.dat.gz",
+        "5new-SCHEMATIC1-one.dat": "october-3-and-5-level-full-bridge--5new-schematic1-one.dat.gz"
+      }
+    },
+    "august-7-level-full-bridge": {
+      "archive": "august-7-level-full-bridge.zip",
+      "input_group": "Pspice/7new",
+      "native_members": [
+        "7new.opj",
+        "7NEW-SCHEMATIC1.ALS",
+        "7NEW-SCHEMATIC1.net",
+        "7new-SCHEMATIC1-one.mrk",
+        "7new-SCHEMATIC1-one.out",
+        "7new-SCHEMATIC1-one.out.1",
+        "7new-SCHEMATIC1-one.prb",
+        "7new-SCHEMATIC1-one.sim",
+        "7new-SCHEMATIC1-one.sim.1OP",
+        "7new-SCHEMATIC1-one.sim.cir",
+        "7new-SCHEMATIC1-one.sim.mif",
+        "7NEW.DBK",
+        "7NEW.DSN",
+        "7levelFullBridge.docx"
+      ],
+      "probe_data": {
+        "7new-SCHEMATIC1-one.dat": "august-7-level-full-bridge--7new-schematic1-one.dat.gz"
+      }
+    },
+    "august-7-level-full-bridge-export": {
+      "archive": "august-7-level-full-bridge-export.zip",
+      "input_group": "7levelFullBridge",
+      "native_members": [
+        "7levelFullBridge.docx",
+        "7NEW.DBK",
+        "7NEW.DSN",
+        "7new.opj",
+        "7NEW-SCHEMATIC1.ALS",
+        "7NEW-SCHEMATIC1.net",
+        "7new-SCHEMATIC1-one.mrk",
+        "7new-SCHEMATIC1-one.out",
+        "7new-SCHEMATIC1-one.out.1",
+        "7new-SCHEMATIC1-one.prb",
+        "7new-SCHEMATIC1-one.sim",
+        "7new-SCHEMATIC1-one.sim.1OP",
+        "7new-SCHEMATIC1-one.sim.cir",
+        "7new-SCHEMATIC1-one.sim.mif"
+      ],
+      "probe_data": {}
+    },
+    "october-7-level-project-index": {
+      "archive": "october-7-level-project-index.zip",
+      "input_group": "New folder (3)",
+      "native_members": [
+        "7NEW-SCHEMATIC1.ALS",
+        "7NEW-SCHEMATIC1.net",
+        "7NEW.DBK",
+        "7NEW.DSN",
+        "7levelFullBridge.docx",
+        "7new-SCHEMATIC1-one.mrk",
+        "7new-SCHEMATIC1-one.out",
+        "7new-SCHEMATIC1-one.out.1",
+        "7new-SCHEMATIC1-one.prb",
+        "7new-SCHEMATIC1-one.sim",
+        "7new-SCHEMATIC1-one.sim.1OP",
+        "7new-SCHEMATIC1-one.sim.cir",
+        "7new-SCHEMATIC1-one.sim.mif",
+        "7new.opj"
+      ],
+      "probe_data": {
+        "7new-SCHEMATIC1-one.dat": "august-7-level-full-bridge--7new-schematic1-one.dat.gz"
+      }
+    }
+  },
+  "probe_files": {
+    "july-3-and-7-level--3level-schematic1-one.dat.gz": {
+      "uncompressed_bytes": 16794518,
+      "uncompressed_sha256": "f790f946aab19c1ebcc8617add2612357962e1e6f73ae84b4d6d6945ee28d515"
+    },
+    "july-3-and-7-level--7level-schematic1-one.dat.gz": {
+      "uncompressed_bytes": 22613374,
+      "uncompressed_sha256": "b10c329ec528b8f98781b93d732eff64025ba2858cebe78f7914151822a4d193"
+    },
+    "july-3-and-5-level-full-bridge--3level-schematic1-2.dat.gz": {
+      "uncompressed_bytes": 29447169,
+      "uncompressed_sha256": "50bf0e6fd2a19f2b660141985ad79dd94b859344d866e3e3199b514647e0fbc7"
+    },
+    "july-3-and-5-level-full-bridge--3level-schematic1-one.dat.gz": {
+      "uncompressed_bytes": 29447173,
+      "uncompressed_sha256": "3e71b7f7be31a4842e4f1641f4b8b209a93b1d47bb2c10ea15c28518acc47493"
+    },
+    "july-3-and-5-level-full-bridge--5new-schematic1-one.dat.gz": {
+      "uncompressed_bytes": 56943841,
+      "uncompressed_sha256": "66d2cf523fdd5406bd276cbc1e8383a7a5a449c91480306269d1cc2f4ed36fed"
+    },
+    "october-3-and-5-level-full-bridge--3level-schematic1-3.dat.gz": {
+      "uncompressed_bytes": 11786796,
+      "uncompressed_sha256": "e6c5db3dc0d30b8bd950f5f34c6c6cf1c848660405f87ae823622c9746f5a2da"
+    },
+    "october-3-and-5-level-full-bridge--3level-schematic1-one.dat.gz": {
+      "uncompressed_bytes": 11786800,
+      "uncompressed_sha256": "d468e6c33462694da41a637c198fc02a7d851d8f4eee486da7ab122d548ad90b"
+    },
+    "october-3-and-5-level-full-bridge--5new-schematic1-2.dat.gz": {
+      "uncompressed_bytes": 43191642,
+      "uncompressed_sha256": "761d329a8804df1261feeb0173f60c79982c29b96458240d9cb3bd7ca8b57668"
+    },
+    "october-3-and-5-level-full-bridge--5new-schematic1-one.dat.gz": {
+      "uncompressed_bytes": 43191646,
+      "uncompressed_sha256": "745e75e581cf98ccbf7e7fd259a8e0f08593c6c3930bda0b9a5769ae4aaaf11c"
+    },
+    "august-7-level-full-bridge--7new-schematic1-one.dat.gz": {
+      "uncompressed_bytes": 83880342,
+      "uncompressed_sha256": "0718d696ae2edec5ce098f95782efe45ac9b8bae2ade3a28ee0398b0657b5ff5"
+    }
+  },
+  "duplicate_source_groups": {
+    "Pspice/circuit": "circuit",
+    "pspicecircuit/circuit": "circuit",
+    "New folder (2)": "3&7LEVEL",
+    "pspicecircuit/3&7LEVEL": "3&7LEVEL",
+    "pspicecircuit/3&5 Level Full Bridge": "3&5 Level Full Bridge",
+    "pspicecircuit/7levelFullBridge": "7levelFullBridge"
+  }
+}
